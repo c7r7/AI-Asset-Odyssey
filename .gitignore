@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+
+# Imported translations (automatically generated from CSV files)
+*.csv.import
+
+# Keystore/key files
+*.keystore
+*.jks
+*.p12
+
+# macOS
+.DS_Store
